@@ -10,4 +10,4 @@
 1. Login with Facebook SDK
 2. Get User Facebook infos
 3. Create user with Firebase with random password
-4. Authenticate user as normal one
+4. Authenticate user with OAuth
